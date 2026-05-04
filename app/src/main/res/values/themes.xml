@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose owns all theming; this minimal theme prevents system UI flicker -->
+    <style name="Theme.StrainTempExplorer" parent="android:Theme.Material.NoTitleBar">
+        <item name="android:windowBackground">#FF050810</item>
+        <item name="android:statusBarColor">#FF050810</item>
+        <item name="android:navigationBarColor">#FF050810</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

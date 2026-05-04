@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StrainTempExplorer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_profile">Profile</string>
+    <string name="scan_hint">Point camera at barcode or QR code</string>
+    <string name="manual_input_hint">Enter strain name…</string>
+    <string name="log_experience">Log Experience</string>
+    <string name="add_log">Add Log</string>
+    <string name="temperature_label">Temperature</string>
+    <string name="flavor_profile">Flavor Profile</string>
+    <string name="no_logs">No tasting logs yet.\nLog your first experience!</string>
+</resources>
